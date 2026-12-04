@@ -15,3 +15,5 @@ require_once plugin_dir_path(__FILE__) . 'pricing-widget.php';
 require_once plugin_dir_path(__FILE__) . 'pricing-sticky-navbar.php';
 // Include the bundle widget
 require_once plugin_dir_path(__FILE__) . 'bundle-widget.php';
+// Include the pricing page pieces ([pricing_page])
+require_once plugin_dir_path(__FILE__) . 'pricing-page.php';
